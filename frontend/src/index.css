@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Ghost frontend: plain, projector-readable. No animation library —
+   the pipeline steps lighting up is the motion. */
+
+html {
+  font-size: 18px;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
